@@ -1,0 +1,37 @@
+{
+  "token": "",
+  "prefix": "!",
+  "ownerId": "1283368765697949759",
+  "guildId": "1472642882950402330",
+  "logChannelId": "1476355248434970756",
+  "botName": "Privilege Security",
+  "embedColor": "#FF0000",
+
+  "antiRaid": {
+    "enabled": true,
+    "maxJoinsPerMinute": 5,
+    "punishmentType": "kick"
+  },
+
+  "protection": {
+    "antiRoleDelete": true,
+    "antiChannelDelete": true,
+    "antiRaid": true
+  },
+
+  "protectionSettings": {
+    "roleProtection": true,
+    "channelProtection": true,
+    "memberProtection": true,
+    "messageProtection": true,
+    "emojiProtection": true,
+    "webhookProtection": true,
+    "banProtection": true,
+    "kickProtection": true
+  },
+
+  "whitelist": [],
+  "permanentRoles": [],
+  "backupEnabled": true,
+  "autoBackupInterval": 3600000
+}
